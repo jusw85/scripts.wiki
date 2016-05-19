@@ -50,4 +50,4 @@ If two instances of glslideshow are run simultaneously, this means:
 ### Workaround
 A Python3 script is placed in `$HOME/bin` to override `xscreensaver-getimage-file` in `xscreensaver`.
 
-It writes `$HOME/.cache/xscreensaver/xscreensaver-getimage-alt.cache` which contains last updated time (within 2s) and image file. Continous invocations of the script within 2s will return the same value.
+It writes `$HOME/.cache/xscreensaver/xscreensaver-getimage-alt.cache` which contains last updated time (within 2s) and image file. Continous invocations of the script within 2s will return the same value, after which it will return the next file in sequence (wrapping around if necessary)
