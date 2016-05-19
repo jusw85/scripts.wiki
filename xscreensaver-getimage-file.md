@@ -6,7 +6,7 @@ Used to override xscreensaver-getimage-file from xscreensaver, which returns ima
 
 ## Background
 
-Requirement: Desktop wallpaper transition in sequence
+Requirement: Desktop wallpaper transition in sequence on multiple monitors. The wallpaper shown on each monitor should be the same
 
 Environment:
 * Multihead 2 x 1920 x 1080 monitors, `xrandr`ed into a single 3840 x 1080 screen
