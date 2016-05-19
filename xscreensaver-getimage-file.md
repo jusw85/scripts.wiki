@@ -37,8 +37,8 @@ But conky doesn't keep transparency. Conky has to be setup with argb and a compo
 
 But now `glslideshow` doesn't work. It has to be wrapped in `xwinwrap`, and run once for each monitor:
 
-    xwinwrap -b -nf -ni -sp -st -ov -g 1920x1080+0+0 -- /usr/lib/xscreensaver/glslideshow -root -zoom 100 -fade 1 -duration 5 -window-id WID
-    xwinwrap -b -nf -ni -sp -st -ov -g 1920x1080+1920+0 -- /usr/lib/xscreensaver/glslideshow -root -zoom 100 -fade 1 -duration 5 -window-id WID
+    xwinwrap -b -nf -ni -sp -st -ov -g 1920x1080+0+0 -- /usr/lib/xscreensaver/glslideshow -root -zoom 100 -fade 1 -duration 5 -window-id WID &
+    xwinwrap -b -nf -ni -sp -st -ov -g 1920x1080+1920+0 -- /usr/lib/xscreensaver/glslideshow -root -zoom 100 -fade 1 -duration 5 -window-id WID &
 
 `glslideshow` statelessly executes `xscreensaver-getimage-file`, which first writes a cache file `$HOME/xscreensaver/xscreensaver-getimage.cache` consisting of paths of image files in the wallpaper directory. It then randomly selects an entry in the cache file and prints to stdout to be used by glslideshow.
 
